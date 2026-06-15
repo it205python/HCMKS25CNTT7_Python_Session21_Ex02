@@ -1,3 +1,5 @@
+from pos_logic import (DRINK_MENU, calculate_total)
+
 import logging
 
 logging.basicConfig(
@@ -62,11 +64,11 @@ def add_to_order(drink_menu, current_order):
         logging.error("ValueError - Invalid quantity input")
 
 
-def calculate_total(order):
-    total = 0
-    for item in order:
-        total += item["price"] * item["quantity"]
-    return total
+# def calculate_total(order):
+#     total = 0
+#     for item in order:
+#         total += item["price"] * item["quantity"]
+#     return total
 
 
 def view_order(order):
@@ -110,11 +112,11 @@ def checkout(order):
 
 
 def main():
-    DRINK_MENU = {
-        "P1": {"name": "Phin Sữa Đá", "price": 35000},
-        "F1": {"name": "Freeze Trà Xanh", "price": 55000},
-        "T1": {"name": "Trà Sen Vàng", "price": 45000}
-    }
+    # DRINK_MENU = {
+    #     "P1": {"name": "Phin Sữa Đá", "price": 35000},
+    #     "F1": {"name": "Freeze Trà Xanh", "price": 55000},
+    #     "T1": {"name": "Trà Sen Vàng", "price": 45000}
+    # }
 
     current_order = []
 
